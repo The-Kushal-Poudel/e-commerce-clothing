@@ -1,0 +1,4 @@
+export const sectionKeys = ['lookbook','wardrobe','featured','categories','story','services'] as const;
+export type Section = typeof sectionKeys[number];
+export type Branding = {name:string;description:string;storyTitle:string;storyText:string;accent:string;typeface:'editorial'|'modern';sections:Record<Section,boolean>};
+export const defaultBranding:Branding={name:'RUNWAY',description:'Considered looks, curated by the studio. An interactive editorial fashion storefront and open-source learning template.',storyTitle:'Less noise.\nMore you.',storyText:'Clothes are a language. We believe in the space between structure and ease, in pieces that can become part of your own story.',accent:'#81745f',typeface:'editorial',sections:{lookbook:true,wardrobe:true,featured:true,categories:true,story:true,services:true}};

@@ -1,0 +1,1 @@
+export default function Loading(){return <main id="main-content" tabIndex={-1} className="release-message" role="status" aria-live="polite"><span className="eyebrow">STUDIO</span><h1>Preparing the edit.</h1><p>Loading the latest collection…</p></main>}

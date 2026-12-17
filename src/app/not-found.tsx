@@ -1,0 +1,2 @@
+/* eslint-disable @next/next/no-html-link-for-pages */
+export default function NotFound(){return <main id="main-content" tabIndex={-1} className="release-message"><span className="eyebrow">STUDIO / NOT FOUND</span><h1>This piece has moved on.</h1><p>The page may have been removed or the product may no longer be published.</p><a className="primary" href="/collection">Explore the collection →</a><a href="/">Return to the runway ↗</a></main>}
